@@ -1,0 +1,159 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f5f5f5;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    background-color: #ff0400;
+    color: white;
+    padding: 20px;
+}
+
+header img {
+    margin-top: 10px;
+    border-radius: 50%;
+}
+
+main, section {
+    padding: 20px;
+}
+
+h2 {
+    color: #ff0400;
+}
+
+/* styling tabel biodata */
+.tabel-biodata {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 500px;
+    background: white;
+}
+
+.tabel-biodata td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+/* efek hover pada link */
+a {
+    color: #185de7;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* tombol */
+button {
+    background-color: #185de7;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #185de7;
+}
+
+/* Tema gelap */
+.dark-theme {
+  background-color: #222;
+  color: #f1f1f1;
+}
+
+.dark-theme h2 {
+  color: #ffcc00;
+}
+
+
+.dark-theme h2 {
+    color: #ffcc00;
+}
+
+.dark-theme a {
+    color: #ffcc00;
+}
+.skills-table {
+  width: 100%;
+  border-collapse: collapse; /* supaya garis rapat */
+  margin-top: 10px;
+}
+
+.skills-table th,
+.skills-table td {
+  border: 1px solid #333; /* garis tabel */
+  padding: 8px;
+  text-align: left;
+}
+
+.skills-table th {
+  background-color: #4CAF50; /* hijau header */
+  color: white;
+}
+
+.skills-table tr:nth-child(even) {
+  background-color: #f2f2f2; /* warna selang-seling */
+}
+
+.skills-table tr:hover {
+  background-color: #ddd; /* efek hover */
+}
+/* Default tabel */
+.skills-table, .tabel-biodata {
+  border-collapse: collapse;
+  width: 60%;
+  margin: 15px auto;
+  background-color: white;
+  color: black;
+}
+
+.skills-table th, .skills-table td,
+.tabel-biodata td {
+  border: 1px solid #333;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+/* Dark mode tabel */
+body.dark-theme .skills-table,
+body.dark-theme .tabel-biodata {
+  background-color: #1e1e1e;
+  color: #f5f5f5;
+  border: 1px solid #555;
+}
+
+body.dark-theme .skills-table th,
+body.dark-theme .tabel-biodata td {
+  border: 1px solid #555;
+}
+/* Striping tabel (mode normal) */
+.skills-table tr:nth-child(even),
+.tabel-biodata tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* Dark mode striping */
+body.dark-theme .skills-table tr:nth-child(even),
+body.dark-theme .tabel-biodata tr:nth-child(even) {
+  background-color: #2a2a2a; /* abu gelap */
+  color: #f5f5f5; /* teks tetap terlihat */
+}
+.skills-table tr:hover,
+.tabel-biodata tr:hover {
+  background-color: #ddd;
+}
+
+body.dark-theme .skills-table tr:hover,
+body.dark-theme .tabel-biodata tr:hover {
+  background-color: #444;
+}
+
